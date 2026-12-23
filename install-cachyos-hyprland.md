@@ -62,7 +62,7 @@ sudo pacman -S jemalloc
 Вместо `nautilus` ставим лёгкий `thunar` (в `hyprland.lua` бинд `Super + E` уже обновлён на него):
 
 ```bash
-sudo pacman -S kitty thunar hyprshot
+sudo pacman -S kitty thunar hyprshot lact
 paru -S zen-browser-bin capitaine-cursors
 ```
 
